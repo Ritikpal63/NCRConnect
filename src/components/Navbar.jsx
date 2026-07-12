@@ -9,7 +9,7 @@ const Navbar = () => {
       <div className="container">
         <div className="logo">
           <i className="fas fa-building" style={{ color: '#60a5fa', marginRight: '6px' }}></i>
-          <Link to='/' className='text-light'>NCR<span className='text-[#60a5fa'>Space</span>Connect</Link>
+          <Link to='/' style={{color:"white"}}>NCR<span>Space</span>Connect</Link>
         </div>
         <div className="nav-links">
           <Link to="/" className={isActive('/')}>Home</Link>
